@@ -1,10 +1,21 @@
 # ∑ Yuque Paste · 语雀粘贴助手
 
-把 AI 回答或笔记里的 Markdown 转成语雀可编辑的公式和代码块。单文件，离线运行，无需安装插件或提供账号。
+把 ChatGPT、DeepSeek 等生成的 Markdown 整理到语雀时，最费时间的往往是重录公式、重排表格，再给每段代码选语言。
+
+**Yuque Paste** 把这些内容一起转成语雀剪贴板格式。下载一个 HTML 文件即可离线使用，无需安装插件或登录。
 
 **[下载离线版 yuque-paste.html](https://github.com/chongmingsuanjia521/yuque-paste/releases/latest/download/yuque-paste.html)** · [反馈问题](https://github.com/chongmingsuanjia521/yuque-paste/issues)
 
-## 使用
+## 用自带示例试一遍
+
+打开文件，点「试用示例」→「转换并复制」。示例里有两个容易混淆的地方。
+
+- 表格里的 `$W$` 是公式，Python 里的 `print("$x$")` 保留原文。
+- 第一段代码没写语言，工具会识别为 Python。第二段标了 `js`，工具会沿用 JavaScript。
+
+![Yuque Paste 离线版载入线性模型示例后的界面](preview.png)
+
+## 使用自己的 Markdown
 
 1. 在 Windows、macOS 或 Linux 上，用新版 Chrome 或 Edge 打开下载的 HTML 文件。
 2. 粘贴 Markdown 原文，保留代码围栏和公式定界符。也可以点「试用示例」。
